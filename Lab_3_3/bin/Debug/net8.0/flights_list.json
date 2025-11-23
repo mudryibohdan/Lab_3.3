@@ -1,0 +1,42 @@
+﻿[
+  {
+    "number": "UA101",
+    "date": "2024-01-15T00:00:00",
+    "departurePoint": "\u041A\u0438\u0457\u0432",
+    "arrivalPoint": "\u041B\u044C\u0432\u0456\u0432",
+    "departureTime": "08:30:00",
+    "arrivalTime": "11:45:00"
+  },
+  {
+    "number": "UA202",
+    "date": "2024-01-16T00:00:00",
+    "departurePoint": "\u041E\u0434\u0435\u0441\u0430",
+    "arrivalPoint": "\u0425\u0430\u0440\u043A\u0456\u0432",
+    "departureTime": "14:00:00",
+    "arrivalTime": "17:30:00"
+  },
+  {
+    "number": "UA303",
+    "date": "2024-01-17T00:00:00",
+    "departurePoint": "\u0414\u043D\u0456\u043F\u0440\u043E",
+    "arrivalPoint": "\u0417\u0430\u043F\u043E\u0440\u0456\u0436\u0436\u044F",
+    "departureTime": "06:15:00",
+    "arrivalTime": "08:00:00"
+  },
+  {
+    "number": "UA404",
+    "date": "2024-01-18T00:00:00",
+    "departurePoint": "\u041B\u044C\u0432\u0456\u0432",
+    "arrivalPoint": "\u041A\u0438\u0457\u0432",
+    "departureTime": "20:00:00",
+    "arrivalTime": "23:15:00"
+  },
+  {
+    "number": "UA505",
+    "date": "2024-01-19T00:00:00",
+    "departurePoint": "\u0425\u0430\u0440\u043A\u0456\u0432",
+    "arrivalPoint": "\u041E\u0434\u0435\u0441\u0430",
+    "departureTime": "10:30:00",
+    "arrivalTime": "14:45:00"
+  }
+]

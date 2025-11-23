@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfReys xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Reys>
+    <Number>1</Number>
+    <Date>2025-11-19T00:00:00</Date>
+    <DeparturePoint>Київ</DeparturePoint>
+    <ArrivalPoint>Львів</ArrivalPoint>
+    <DepartureTime>PT8H30M</DepartureTime>
+    <ArrivalTime>PT11H10M</ArrivalTime>
+  </Reys>
+  <Reys>
+    <Number>2</Number>
+    <Date>2025-11-19T00:00:00</Date>
+    <DeparturePoint>Київ</DeparturePoint>
+    <ArrivalPoint>Одеса</ArrivalPoint>
+    <DepartureTime>PT9H</DepartureTime>
+    <ArrivalTime>PT11H</ArrivalTime>
+  </Reys>
+  <Reys>
+    <Number>3</Number>
+    <Date>2025-11-20T00:00:00</Date>
+    <DeparturePoint>Львів</DeparturePoint>
+    <ArrivalPoint>Харків</ArrivalPoint>
+    <DepartureTime>PT7H15M</DepartureTime>
+    <ArrivalTime>PT11H45M</ArrivalTime>
+  </Reys>
+  <Reys>
+    <Number>4</Number>
+    <Date>2025-11-20T00:00:00</Date>
+    <DeparturePoint>Харків</DeparturePoint>
+    <ArrivalPoint>Київ</ArrivalPoint>
+    <DepartureTime>PT18H</DepartureTime>
+    <ArrivalTime>PT19H15M</ArrivalTime>
+  </Reys>
+  <Reys>
+    <Number>5</Number>
+    <Date>2025-11-21T00:00:00</Date>
+    <DeparturePoint>Одеса</DeparturePoint>
+    <ArrivalPoint>Київ</ArrivalPoint>
+    <DepartureTime>PT6H50M</DepartureTime>
+    <ArrivalTime>PT8H25M</ArrivalTime>
+  </Reys>
+</ArrayOfReys>

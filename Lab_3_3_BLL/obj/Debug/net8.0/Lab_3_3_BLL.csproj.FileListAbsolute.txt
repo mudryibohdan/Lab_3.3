@@ -1,0 +1,15 @@
+D:\Lab_3_3\Lab_3_3_BLL\bin\Debug\net8.0\Lab_3_3_BLL.deps.json
+D:\Lab_3_3\Lab_3_3_BLL\bin\Debug\net8.0\Lab_3_3_BLL.dll
+D:\Lab_3_3\Lab_3_3_BLL\bin\Debug\net8.0\Lab_3_3_BLL.pdb
+D:\Lab_3_3\Lab_3_3_BLL\bin\Debug\net8.0\Lab_3_3_DAL.dll
+D:\Lab_3_3\Lab_3_3_BLL\bin\Debug\net8.0\Lab_3_3_DAL.pdb
+D:\Lab_3_3\Lab_3_3_BLL\obj\Debug\net8.0\Lab_3_3_BLL.csproj.AssemblyReference.cache
+D:\Lab_3_3\Lab_3_3_BLL\obj\Debug\net8.0\Lab_3_3_BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Lab_3_3\Lab_3_3_BLL\obj\Debug\net8.0\Lab_3_3_BLL.AssemblyInfoInputs.cache
+D:\Lab_3_3\Lab_3_3_BLL\obj\Debug\net8.0\Lab_3_3_BLL.AssemblyInfo.cs
+D:\Lab_3_3\Lab_3_3_BLL\obj\Debug\net8.0\Lab_3_3_BLL.csproj.CoreCompileInputs.cache
+D:\Lab_3_3\Lab_3_3_BLL\obj\Debug\net8.0\Lab_3_3_.23525904.Up2Date
+D:\Lab_3_3\Lab_3_3_BLL\obj\Debug\net8.0\Lab_3_3_BLL.dll
+D:\Lab_3_3\Lab_3_3_BLL\obj\Debug\net8.0\refint\Lab_3_3_BLL.dll
+D:\Lab_3_3\Lab_3_3_BLL\obj\Debug\net8.0\Lab_3_3_BLL.pdb
+D:\Lab_3_3\Lab_3_3_BLL\obj\Debug\net8.0\ref\Lab_3_3_BLL.dll

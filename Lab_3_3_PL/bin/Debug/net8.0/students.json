@@ -1,0 +1,70 @@
+﻿[
+  {
+    "LastName": "\u041A\u043E\u0437\u0430\u043A",
+    "FirstName": "\u0414\u043C\u0438\u0442\u0440\u043E",
+    "Course": 2,
+    "StudentCardNumber": "AA123321",
+    "Gender": 1,
+    "AverageGrade": 93,
+    "GradeBookNumber": "AA123321",
+    "Doctor": null,
+    "Mechanic": null,
+    "CreatedAt": "2025-11-20T14:08:09.7349096Z"
+  },
+  {
+    "LastName": "\u041A\u043E\u0432\u0430\u043B\u0435\u043D\u043A\u043E",
+    "FirstName": "\u0406\u043B\u043B\u044F",
+    "Course": 2,
+    "StudentCardNumber": "AB12345",
+    "Gender": 1,
+    "AverageGrade": 95,
+    "GradeBookNumber": "ZK-1001",
+    "Doctor": {
+      "FullName": "\u0434-\u0440 \u0410\u043D\u043D\u0430 \u041B\u0438\u0441\u0435\u043D\u043A\u043E",
+      "Speciality": "\u0422\u0435\u0440\u0430\u043F\u0435\u0432\u0442",
+      "Clinic": "\u041D\u0410\u0423"
+    },
+    "Mechanic": {
+      "FullName": "\u041F\u0435\u0442\u0440\u043E \u041C\u0435\u0445\u0430\u043D\u0456\u043A",
+      "Workshop": "STEM Lab",
+      "FavoriteSkill": "\u0432\u0438\u0433\u0430\u0434\u0443\u0432\u0430\u0442\u0438 \u0456\u0441\u0442\u043E\u0440\u0456\u0457"
+    },
+    "CreatedAt": "2025-11-20T14:08:09.7349436Z"
+  },
+  {
+    "LastName": "\u041C\u0435\u043B\u044C\u043D\u0438\u043A",
+    "FirstName": "\u041E\u043B\u0435\u043D\u0430",
+    "Course": 1,
+    "StudentCardNumber": "AB22345",
+    "Gender": 2,
+    "AverageGrade": 88,
+    "GradeBookNumber": "ZK-1002",
+    "Doctor": null,
+    "Mechanic": null,
+    "CreatedAt": "2025-11-20T14:08:09.735028Z"
+  },
+  {
+    "LastName": "\u0414\u0435\u043C\u0447\u0443\u043A",
+    "FirstName": "\u0410\u043D\u0434\u0440\u0456\u0439",
+    "Course": 2,
+    "StudentCardNumber": "AB32345",
+    "Gender": 1,
+    "AverageGrade": 91,
+    "GradeBookNumber": "ZK-1003",
+    "Doctor": null,
+    "Mechanic": null,
+    "CreatedAt": "2025-11-20T14:08:09.7350283Z"
+  },
+  {
+    "LastName": "\u0412\u0430\u043B\u0443\u0454\u0432",
+    "FirstName": "\u0412\u0430\u0441\u044F",
+    "Course": 2,
+    "StudentCardNumber": "AA345543",
+    "Gender": 1,
+    "AverageGrade": 98,
+    "GradeBookNumber": "AA345543",
+    "Doctor": null,
+    "Mechanic": null,
+    "CreatedAt": "2025-11-20T14:08:09.7350285Z"
+  }
+]

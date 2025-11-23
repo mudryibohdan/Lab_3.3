@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfFlight xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Flight>
+    <Number>UA101</Number>
+    <Date>2024-01-15T00:00:00</Date>
+    <DeparturePoint>Київ</DeparturePoint>
+    <ArrivalPoint>Львів</ArrivalPoint>
+    <DepartureTime>PT8H30M</DepartureTime>
+    <ArrivalTime>PT11H45M</ArrivalTime>
+  </Flight>
+  <Flight>
+    <Number>UA202</Number>
+    <Date>2024-01-16T00:00:00</Date>
+    <DeparturePoint>Одеса</DeparturePoint>
+    <ArrivalPoint>Харків</ArrivalPoint>
+    <DepartureTime>PT14H</DepartureTime>
+    <ArrivalTime>PT17H30M</ArrivalTime>
+  </Flight>
+  <Flight>
+    <Number>UA303</Number>
+    <Date>2024-01-17T00:00:00</Date>
+    <DeparturePoint>Дніпро</DeparturePoint>
+    <ArrivalPoint>Запоріжжя</ArrivalPoint>
+    <DepartureTime>PT6H15M</DepartureTime>
+    <ArrivalTime>PT8H</ArrivalTime>
+  </Flight>
+  <Flight>
+    <Number>UA404</Number>
+    <Date>2024-01-18T00:00:00</Date>
+    <DeparturePoint>Львів</DeparturePoint>
+    <ArrivalPoint>Київ</ArrivalPoint>
+    <DepartureTime>PT20H</DepartureTime>
+    <ArrivalTime>PT23H15M</ArrivalTime>
+  </Flight>
+  <Flight>
+    <Number>UA505</Number>
+    <Date>2024-01-19T00:00:00</Date>
+    <DeparturePoint>Харків</DeparturePoint>
+    <ArrivalPoint>Одеса</ArrivalPoint>
+    <DepartureTime>PT10H30M</DepartureTime>
+    <ArrivalTime>PT14H45M</ArrivalTime>
+  </Flight>
+</ArrayOfFlight>

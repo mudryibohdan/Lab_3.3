@@ -1,0 +1,42 @@
+﻿[
+  {
+    "Number": 1,
+    "Date": "2025-11-19T00:00:00",
+    "DeparturePoint": "\u041A\u0438\u0457\u0432",
+    "ArrivalPoint": "\u041B\u044C\u0432\u0456\u0432",
+    "DepartureTime": "08:30:00",
+    "ArrivalTime": "11:10:00"
+  },
+  {
+    "Number": 2,
+    "Date": "2025-11-19T00:00:00",
+    "DeparturePoint": "\u041A\u0438\u0457\u0432",
+    "ArrivalPoint": "\u041E\u0434\u0435\u0441\u0430",
+    "DepartureTime": "09:00:00",
+    "ArrivalTime": "11:00:00"
+  },
+  {
+    "Number": 3,
+    "Date": "2025-11-20T00:00:00",
+    "DeparturePoint": "\u041B\u044C\u0432\u0456\u0432",
+    "ArrivalPoint": "\u0425\u0430\u0440\u043A\u0456\u0432",
+    "DepartureTime": "07:15:00",
+    "ArrivalTime": "11:45:00"
+  },
+  {
+    "Number": 4,
+    "Date": "2025-11-20T00:00:00",
+    "DeparturePoint": "\u0425\u0430\u0440\u043A\u0456\u0432",
+    "ArrivalPoint": "\u041A\u0438\u0457\u0432",
+    "DepartureTime": "18:00:00",
+    "ArrivalTime": "19:15:00"
+  },
+  {
+    "Number": 5,
+    "Date": "2025-11-21T00:00:00",
+    "DeparturePoint": "\u041E\u0434\u0435\u0441\u0430",
+    "ArrivalPoint": "\u041A\u0438\u0457\u0432",
+    "DepartureTime": "06:50:00",
+    "ArrivalTime": "08:25:00"
+  }
+]
